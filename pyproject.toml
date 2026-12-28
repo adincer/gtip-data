@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gtip-data"
+version = "2026.7.11"
+description = "The Turkish customs tariff (GTİP) as open data: JSON, CSV and SQLite"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+keywords = ["gtip", "customs", "tariff", "hs-code", "turkey", "gümrük"]
+classifiers = [
+  "Natural Language :: Turkish",
+  "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+build = ["xlrd>=2.0.1"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "xlrd>=2.0.1"]
+
+[project.scripts]
+gtip-data = "gtip_data.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gtip_data"]
+exclude = ["*.sqlite"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/2024/gtip.csv" = "gtip_data/data/2024/gtip.csv"
+"data/2026/gtip.csv" = "gtip_data/data/2026/gtip.csv"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # Turkish letters are not typos

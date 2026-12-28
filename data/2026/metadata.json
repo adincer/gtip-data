@@ -1,0 +1,23 @@
+{
+  "edition": "2026",
+  "title": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli",
+  "decision": "10781",
+  "gazette": "33123 (1. Mükerrer)",
+  "gazette_date": "2025-12-30",
+  "valid_from": "2026-01-01",
+  "gazette_url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251230M1-2.pdf",
+  "note": "Includes decision 11507 of 11 July 2026. The yearly file for 2025 is not on the Ministry's list.",
+  "source_url": "https://ticaret.gov.tr/data/5dee4b8813b876e93804be6f/2026%20TGTC.zip",
+  "source_sha256": "073bef48ff2bcaf5f04bf2f48e17b26a4062b06ece30067249d635afb90a55f3",
+  "amendments": [
+    {
+      "decision": "11507",
+      "gazette": "33307",
+      "gazette_date": "2026-07-11",
+      "valid_from": "2026-07-11",
+      "gazette_url": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-8.pdf"
+    }
+  ],
+  "line_count": 24578,
+  "declarable_count": 15763
+}

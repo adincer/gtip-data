@@ -1,0 +1,38 @@
+# Every file the dataset is built from. A new year or a mid-year decision starts with an entry here.
+
+[editions.2024]
+title = "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli"
+decision = "8040"
+gazette = "32415 (1. Mükerrer)"
+gazette_date = 2023-12-30
+valid_from = 2024-01-01
+gazette_url = "https://www.resmigazete.gov.tr/eskiler/2023/12/20231230M1-1.pdf"
+urls = [
+  "https://ggm.ticaret.gov.tr/data/659024e713b876fb4cb760e0/2024%20TGTC%20CUMHURBA%C5%9EKANLI%C4%9EI%20-web.zip",
+  "https://ticaret.gov.tr/data/5dee4b8813b876e93804be6f/2024%20TGTC%20CUMHURBA%C5%9EKANLI%C4%9EI%20-web.zip",
+]
+sha256 = "ebfbc49d6d523eec578a1f45088f80b3e08eda27a6b1d622115f36b8032b352f"
+note = "As published on 30 December 2023. Changes made during 2024 are not applied."
+
+[editions.2026]
+title = "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli"
+decision = "10781"
+gazette = "33123 (1. Mükerrer)"
+gazette_date = 2025-12-30
+valid_from = 2026-01-01
+gazette_url = "https://www.resmigazete.gov.tr/eskiler/2025/12/20251230M1-2.pdf"
+urls = [
+  "https://ticaret.gov.tr/data/5dee4b8813b876e93804be6f/2026%20TGTC.zip",
+  "https://ggm.ticaret.gov.tr/data/6954cea313b8762ee854542c/2026%20TGTC.zip",
+]
+sha256 = "073bef48ff2bcaf5f04bf2f48e17b26a4062b06ece30067249d635afb90a55f3"
+compare_with = "2024"
+note = "Includes decision 11507 of 11 July 2026. The yearly file for 2025 is not on the Ministry's list."
+
+[[editions.2026.amendments]]
+decision = "11507"
+gazette = "33307"
+gazette_date = 2026-07-11
+valid_from = 2026-07-11
+gazette_url = "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-8.pdf"
+file = "amendments/2026-11507.tsv"

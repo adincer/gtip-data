@@ -1,0 +1,28 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e '.[build]' pytest
+      - run: gtip-data build
+      - run: git diff --exit-code -- data
+      - run: pytest
+      - name: Attach the data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir dist
+          for folder in data/*/; do
+            year=$(basename "$folder")
+            for kind in csv json sqlite; do cp "$folder/gtip.$kind" "dist/gtip-$year.$kind"; done
+          done
+          gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --generate-notes

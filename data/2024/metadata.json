@@ -1,0 +1,15 @@
+{
+  "edition": "2024",
+  "title": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli",
+  "decision": "8040",
+  "gazette": "32415 (1. Mükerrer)",
+  "gazette_date": "2023-12-30",
+  "valid_from": "2024-01-01",
+  "gazette_url": "https://www.resmigazete.gov.tr/eskiler/2023/12/20231230M1-1.pdf",
+  "note": "As published on 30 December 2023. Changes made during 2024 are not applied.",
+  "source_url": "https://ggm.ticaret.gov.tr/data/659024e713b876fb4cb760e0/2024%20TGTC%20CUMHURBA%C5%9EKANLI%C4%9EI%20-web.zip",
+  "source_sha256": "ebfbc49d6d523eec578a1f45088f80b3e08eda27a6b1d622115f36b8032b352f",
+  "amendments": [],
+  "line_count": 24473,
+  "declarable_count": 15716
+}

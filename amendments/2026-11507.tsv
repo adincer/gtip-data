@@ -1,0 +1,178 @@
+# Decision 11507 of 10 July 2026, Official Gazette 33307 of 11 July 2026, in force the same day.
+# https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-8.pdf
+# Typed by hand from the scanned decision. "@replace" removes the lines from the first code to the
+# last one (both included) and puts the rows below in their place. Columns: code, text, unit.
+@replace	2850.00.20.00.00	
+	- Hidrürler; nitrürler	
+2850.00.20.00.11	- - Bor nitrür	-
+2850.00.20.00.19	- - Diğerleri	-
+@replace	3215.90.70.00.19	
+3215.90.70.00.12	- - - Dövme mürekkepleri	-
+3215.90.70.00.19	- - - Diğerleri	-
+@replace	3824.99.65.00.00	
+	- - - - Dökümcülükte kullanılan türden yardımcı ürünler (3824.10.00.00 alt pozisyonunda belirtilenler hariç)	
+3824.99.65.00.11	- - - - - Bor nitrür içerenler	-
+3824.99.65.00.19	- - - - - Diğerleri	-
+@replace	3901.10.90.00.12	
+	- - - Polietilen kompaundları	
+3901.10.90.00.13	- - - - Cam elyaf içerenler	-
+3901.10.90.00.18	- - - - Diğerleri	-
+@replace	3901.20.90.00.12	
+	- - - Polietilen kompaundları	
+3901.20.90.00.13	- - - - Cam elyaf içerenler	-
+3901.20.90.00.18	- - - - Diğerleri	-
+@replace	3902.10.00.00.11	
+	- - Polipropilen kompaundları	
+3902.10.00.00.01	- - - Cam elyaf içerenler	-
+3902.10.00.00.09	- - - Diğerleri	-
+@replace	3902.30.00.00.11	
+	- - Polipropilen kopolimerleri kompaundları	
+3902.30.00.00.01	- - - Cam elyaf içerenler	-
+3902.30.00.00.09	- - - Diğerleri	-
+@replace	3917.32.00.20.00..3917.32.00.40.00	
+@replace	3917.39.00.30.00..3917.39.00.40.00	
+@replace	3926.90.97.90.29	
+3926.90.97.90.23	- - - - Contalar	-
+3926.90.97.90.29	- - - - Diğerleri	-
+@replace	4810.29.30.00.00..4810.29.80.90.00	
+	- - - Rulo halinde	
+4810.29.30.00.11	- - - - Birincil elyaftan	-
+4810.29.30.00.19	- - - - Diğerleri	-
+	- - - Diğerleri	
+	- - - - Kaydedici cihazlara mahsus diyagram kağıtları	
+4810.29.80.10.11	- - - - - Birincil elyaftan	-
+4810.29.80.10.19	- - - - - Diğerleri	-
+	- - - - Diğerleri	
+4810.29.80.90.11	- - - - - Birincil elyaftan	-
+4810.29.80.90.19	- - - - - Diğerleri	-
+@replace	4810.92.10.00.00..4810.92.90.00.00	
+	- - - Her tabakası beyazlatılmış	
+4810.92.10.00.11	- - - - Birincil elyaftan	-
+4810.92.10.00.19	- - - - Diğerleri	-
+	- - - Sadece bir dış tabakası beyazlatılmış	
+4810.92.30.00.11	- - - - Birincil elyaftan	-
+4810.92.30.00.19	- - - - Diğerleri	-
+	- - - Diğerleri	
+4810.92.90.00.11	- - - - Birincil elyaftan	-
+4810.92.90.00.19	- - - - Diğerleri	-
+@replace	4811.90.00.90.11	
+	- - - Termal kağıtlar	
+4811.90.00.90.01	- - - - Genişliği 10 cm. yi geçmeyenler	-
+4811.90.00.90.09	- - - - Diğerleri	-
+@replace	8301.10.00.00.19	
+8301.10.00.00.12	- - Gövdesi pirinçten olanlar	-
+8301.10.00.00.19	- - Diğerleri	-
+@replace	8424.30.90.00.00	
+	- - - Diğerleri:	
+8424.30.90.00.11	- - - - Buharlı temizleme makinaları	-
+8424.30.90.00.19	- - - - Diğerleri	-
+@replace	8481.80.81.00.00	
+	- - - - Küresel ve konik valfler:	
+8481.80.81.00.11	- - - - - Aluminyumdan olanlar	-
+8481.80.81.00.12	- - - - - Bakırdan (pirinç dahil) olanlar	-
+8481.80.81.00.19	- - - - - Diğerleri	-
+@replace	8481.90.00.00.11..8481.90.00.00.19	
+	- - Metal dökümden olanlar:	
+8481.90.00.00.01	- - - Aluminyumdan olanlar	-
+8481.90.00.00.02	- - - Bakırdan (pirinç dahil) olanlar	-
+8481.90.00.00.09	- - - Diğerleri	-
+	- - Diğerleri:	
+8481.90.00.00.21	- - - Aluminyumdan olanlar	-
+8481.90.00.00.22	- - - Bakırdan (pirinç dahil) olanlar	-
+8481.90.00.00.29	- - - Diğerleri	-
+@replace	8517.62.00.90.00	
+	- - - Diğerleri:	
+8517.62.00.90.11	- - - - Akıllı saatler	-
+8517.62.00.90.19	- - - - Diğerleri	-
+@replace	8518.30.00.90.00	
+	- - Diğerleri:	
+8518.30.00.90.11	- - - Kablosuz kulaklıklar	-
+8518.30.00.90.19	- - - Diğerleri	-
+@replace	8536.50.19.00.00	
+	- - - - Diğerleri:	
+8536.50.19.00.11	- - - - - Hareket algılama özelliği olanlar	-
+8536.50.19.00.19	- - - - - Diğerleri	-
+@replace	8536.50.80.00.11	
+8536.50.80.00.10	- - - - Hareket algılama özelliği olanlar	-
+8536.50.80.00.11	- - - - Floresans ampuller için komple starterler	-
+@replace	8536.50.80.00.15	
+8536.50.80.00.15	- - - - Ev tipi anahtarlar (Hareket algılama özelliği olanlar hariç)	-
+@replace	8708.80.91.00.00..8708.80.99.00.00	
+	- - - - Kapalı kalıpta dövülmüş çelikten olanlar	
+8708.80.91.00.11	- - - - - Salıncaklar	-
+8708.80.91.00.19	- - - - - Diğerleri	-
+	- - - - Diğerleri	
+8708.80.99.00.11	- - - - - Salıncaklar	-
+8708.80.99.00.19	- - - - - Diğerleri	-
+@replace	8708.93.90.00.13..8708.93.90.00.19	
+	- - - - - Metal dökümden olanlar	
+8708.93.90.00.21	- - - - - - Baskı komplesi	-
+8708.93.90.00.22	- - - - - - Disk komplesi	-
+8708.93.90.00.29	- - - - - - Diğerleri	-
+	- - - - - Diğerleri	
+8708.93.90.00.31	- - - - - - Baskı komplesi	-
+8708.93.90.00.32	- - - - - - Disk komplesi	-
+8708.93.90.00.39	- - - - - - Diğerleri	-
+@replace	9503.00.10.11.00..9503.00.99.00.00	
+9503.00.10.00.11	- - Oyuncak bebekler için arabalar	-
+9503.00.10.00.12	- - Üç tekerlekli bisikletler	-
+9503.00.10.00.13	- - Skuterler	-
+9503.00.10.00.19	- - Diğerleri	-
+9503.00.10.00.29	- - Aksam, parça ve aksesuarlar	-
+	- Sadece insan şeklinde yapma bebekler (bunların aksam, parça ve aksesuarları dahil):	
+9503.00.21.00.00	- - Oyuncak bebekler	-
+9503.00.29.00.00	- - Aksam, parça ve aksesuarlar	-
+	- Elektrikli trenler (rayları, işaretleri ve diğer aksesuarı dahil);birleştirilecek türden küçültülmüş modeller:	
+9503.00.30.00.11	- - Elektrikli trenler; birleştirilecek türden küçültülmüş modeller	-
+9503.00.30.00.19	- - Aksam, parça ve aksesuarlar	-
+	- Diğer yapı setleri ve yapı oyuncakları:	
+	- - Plastik maddelerden olanlar:	
+9503.00.35.00.11	- - - Yapı setleri ve yapı oyuncakları	-
+9503.00.35.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Diğer maddelerden olanlar:	
+9503.00.39.00.11	- - - Yapı setleri ve yapı oyuncakları	-
+9503.00.39.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- Hayvanları ve insan dışı yaratıkları tasvir eden oyuncaklar:	
+	- - İçleri doldurulmuş olanlar	
+9503.00.41.00.11	- - - Hayvanları ve insan dışı yaratıkları tasvir eden oyuncaklar	-
+9503.00.41.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Diğerleri	
+9503.00.49.00.11	- - - Hayvanları ve insan dışı yaratıkları tasvir eden oyuncaklar	-
+9503.00.49.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- Oyuncak müzik alet ve cihazları	
+9503.00.55.00.11	- - Oyuncak müzik alet ve cihazları	-
+9503.00.55.00.19	- - Aksam, parça ve aksesuarlar	-
+	- Bilmeceler:	
+	- - Ahşap olanlar	
+9503.00.61.00.11	- - - Bilmeceler	-
+9503.00.61.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Diğerleri	
+9503.00.69.00.11	- - - Bilmeceler	-
+9503.00.69.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- Diğer oyuncaklar (takım veya set halinde olanlar)	
+9503.00.70.00.11	- - Oyuncaklar (takım veya set halinde olanlar)	-
+9503.00.70.00.19	- - Aksam, parça ve aksesuarlar	-
+	- Diğer oyuncak ve modeller (motorlu olanlar):	
+	- - Plastik maddelerden olanlar	
+9503.00.75.00.11	- - - Oyuncak ve modeller (motorlu olanlar)	-
+9503.00.75.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Diğer maddelerden olanlar	
+9503.00.79.00.11	- - - Oyuncak ve modeller (motorlu olanlar)	-
+9503.00.79.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- Diğerleri:	
+	- - Oyuncak silahlar	
+9503.00.81.00.11	- - - Oyuncak silahlar	-
+9503.00.81.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Kalıplanarak elde edilen minyatür metal modeller	
+9503.00.85.00.11	- - - Kalıplanarak elde edilen minyatür metal modeller	-
+9503.00.85.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Esas olarak çocuklar için dizayn edilmiş taşınabilir interaktif elektronik eğitim cihazları	
+9503.00.87.00.11	- - - Esas olarak çocuklar için dizayn edilmiş taşınabilir interaktif elektronik eğitim cihazları	-
+9503.00.87.00.19	- - - Aksam, parça ve aksesuarlar	-
+	- - Diğerleri:	
+	- - - Plastik maddelerden olanlar	
+9503.00.95.00.11	- - - - Oyuncaklar	-
+9503.00.95.00.19	- - - - Aksam, parça ve aksesuarlar	-
+	- - - Diğerleri	
+9503.00.99.00.11	- - - - Oyuncaklar	-
+9503.00.99.00.19	- - - - Aksam, parça ve aksesuarlar	-
