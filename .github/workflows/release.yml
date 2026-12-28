@@ -25,4 +25,8 @@ jobs:
             year=$(basename "$folder")
             for kind in csv json sqlite; do cp "$folder/gtip.$kind" "dist/gtip-$year.$kind"; done
           done
-          gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --generate-notes
+          # The release exists already if the tag was made on GitHub's "new release" page.
+          if ! gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes
+          fi
+          gh release upload "$GITHUB_REF_NAME" dist/* --clobber

@@ -32,5 +32,5 @@ Without the downloaded files in `.cache/`, the tests that compare against the so
 ## Release
 
 Set `version` in `pyproject.toml` to the date the data is valid from, then push a tag such as
-`v2026.7.11`. The release workflow rebuilds the data, checks that it matches the committed files, and
+`v2026.7.11`, or publish a release with that tag on GitHub. The release workflow rebuilds the data, checks that it matches the committed files, and
 attaches the SQLite files.
